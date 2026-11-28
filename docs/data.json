@@ -1,110 +1,101 @@
 {
- "generated_at": "2026-11-28T15:01:22+00:00",
+ "generated_at": "2026-11-28T22:20:27+00:00",
  "cycle": {
-  "run_id": 612,
-  "generation_evaluated": 582,
-  "next_generation": 583,
+  "run_id": 613,
+  "generation_evaluated": 583,
+  "next_generation": 584,
   "items_ingested": 4,
   "llm_enabled": false,
   "llm_calls": 0,
   "status": "success",
   "publication": {
-   "published": true,
-   "title": "Veille critique : ai-designed, astronomers, reprogram en 4 signaux à suivre",
-   "agent": "Critique-582.4",
-   "fitness": 0.828,
-   "path": "/home/runner/work/agent-evolution-system/agent-evolution-system/docs/posts/2026-11-28-veille-critique-ai-designed-astronomers-reprogram-en-4-signa.md"
+   "published": false,
+   "reason": "cadençage : dernière publication il y a 7.3 h, minimum 12 h",
+   "title": "Veille critique : show, 2027, predictions en 4 signaux à suivre"
   }
  },
  "population": {
   "population": 5,
-  "generation": 582,
-  "best_fitness": 0.828,
+  "generation": 583,
+  "best_fitness": 0.845,
   "best_agent": "Critique-582.4",
-  "best_agent_id": "e94a4c70fdf641dc",
-  "avg_fitness": 0.8088,
+  "best_agent_id": "858007fe3e5e4fba",
+  "avg_fitness": 0.845,
   "diversity": 1.0
  },
  "agents": [
   {
-   "agent_id": "e94a4c70fdf641dc",
-   "fitness": 0.828,
+   "agent_id": "858007fe3e5e4fba",
+   "fitness": 0.845,
    "readability": 1.0,
-   "keyword_score": 0.24,
+   "keyword_score": 0.325,
    "ctr_score": 0.9,
    "compliance": 1.0,
    "originality": 1.0,
    "name": "Critique-582.4",
    "tone": "critique",
-   "origin": "crossover",
+   "origin": "elite",
    "temperature": 0.2936788867113664,
    "mutation_rate": 0.9
   },
   {
-   "agent_id": "144cc7de74c347c2",
-   "fitness": 0.804,
+   "agent_id": "4ccc0524092d41fd",
+   "fitness": 0.845,
    "readability": 1.0,
-   "keyword_score": 0.24,
-   "ctr_score": 0.78,
+   "keyword_score": 0.325,
+   "ctr_score": 0.9,
    "compliance": 1.0,
    "originality": 1.0,
-   "name": "Analytique-576.3",
-   "tone": "analytique",
-   "origin": "elite",
-   "temperature": 0.45577941775140807,
+   "name": "Critique-583.2",
+   "tone": "critique",
+   "origin": "crossover",
+   "temperature": 0.21190309695782936,
    "mutation_rate": 0.87
   },
   {
-   "agent_id": "0cca5c94b6bf43de",
-   "fitness": 0.804,
+   "agent_id": "1eae9e0e2c844c23",
+   "fitness": 0.845,
    "readability": 1.0,
-   "keyword_score": 0.24,
-   "ctr_score": 0.78,
+   "keyword_score": 0.325,
+   "ctr_score": 0.9,
    "compliance": 1.0,
    "originality": 1.0,
-   "name": "Analytique-582.2",
+   "name": "Analytique-583.3",
    "tone": "analytique",
    "origin": "crossover",
-   "temperature": 0.3539034920090861,
-   "mutation_rate": 0.9
+   "temperature": 0.41096074692532336,
+   "mutation_rate": 0.87
   },
   {
-   "agent_id": "817d313c9aa64203",
-   "fitness": 0.804,
+   "agent_id": "af4a9263bac44172",
+   "fitness": 0.845,
    "readability": 1.0,
-   "keyword_score": 0.24,
-   "ctr_score": 0.78,
+   "keyword_score": 0.325,
+   "ctr_score": 0.9,
    "compliance": 1.0,
    "originality": 1.0,
-   "name": "Analytique-582.3",
-   "tone": "analytique",
-   "origin": "crossover",
-   "temperature": 0.2638246668829295,
-   "mutation_rate": 0.9
-  },
-  {
-   "agent_id": "9d05703218c94498",
-   "fitness": 0.804,
-   "readability": 1.0,
-   "keyword_score": 0.24,
-   "ctr_score": 0.78,
-   "compliance": 1.0,
-   "originality": 1.0,
-   "name": "Pédagogique-582.5",
+   "name": "Pédagogique-583.4",
    "tone": "pédagogique",
    "origin": "crossover",
-   "temperature": 0.3337826410411991,
-   "mutation_rate": 0.9
+   "temperature": 0.2774938951034286,
+   "mutation_rate": 0.855
+  },
+  {
+   "agent_id": "0f1fccc0eeb84f4d",
+   "fitness": 0.845,
+   "readability": 1.0,
+   "keyword_score": 0.325,
+   "ctr_score": 0.9,
+   "compliance": 1.0,
+   "originality": 1.0,
+   "name": "Analytique-583.5",
+   "tone": "analytique",
+   "origin": "crossover",
+   "temperature": 0.4631228866751108,
+   "mutation_rate": 0.87
   }
  ],
  "generations": [
-  {
-   "generation": 523,
-   "population": 5,
-   "avg_fitness": 0.81464,
-   "best_fitness": 0.8148,
-   "worst_fitness": 0.8146
-  },
   {
    "generation": 524,
    "population": 5,
@@ -517,9 +508,25 @@
    "avg_fitness": 0.8088000000000001,
    "best_fitness": 0.828,
    "worst_fitness": 0.804
+  },
+  {
+   "generation": 583,
+   "population": 5,
+   "avg_fitness": 0.845,
+   "best_fitness": 0.845,
+   "worst_fitness": 0.845
   }
  ],
  "runs": [
+  {
+   "id": 613,
+   "started_at": "2026-11-28T22:20:21+00:00",
+   "finished_at": "2026-11-28T22:20:27+00:00",
+   "generation": 583,
+   "status": "success",
+   "items_ingested": 4,
+   "notes": "llm indisponible (mode dégradé); cadençage : dernière publication il y a 7.3 h, minimum 12 h"
+  },
   {
    "id": 612,
    "started_at": "2026-11-28T15:01:14+00:00",
@@ -870,15 +877,6 @@
    "status": "success",
    "items_ingested": 4,
    "notes": "llm indisponible (mode dégradé)"
-  },
-  {
-   "id": 573,
-   "started_at": "2026-11-15T01:28:50+00:00",
-   "finished_at": "2026-11-15T01:29:00+00:00",
-   "generation": 543,
-   "status": "success",
-   "items_ingested": 4,
-   "notes": "llm indisponible (mode dégradé); cadençage : dernière publication il y a 9.2 h, minimum 12 h"
   }
  ],
  "publications": [
