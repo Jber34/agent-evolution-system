@@ -1,25 +1,33 @@
 {
-  "run_id": 611,
-  "generation_evaluated": 581,
-  "next_generation": 582,
+  "run_id": 612,
+  "generation_evaluated": 582,
+  "next_generation": 583,
   "items_ingested": 4,
   "llm_enabled": false,
   "llm_calls": 0,
   "population": {
     "population": 5,
-    "generation": 581,
-    "best_fitness": 0.8074,
-    "best_agent": "Analytique-576.3",
-    "best_agent_id": "3e36c4151c4d465b",
-    "avg_fitness": 0.8074,
+    "generation": 582,
+    "best_fitness": 0.828,
+    "best_agent": "Critique-582.4",
+    "best_agent_id": "e94a4c70fdf641dc",
+    "avg_fitness": 0.8088,
     "diversity": 1.0
   },
   "publication": {
-    "published": false,
-    "reason": "cadençage : dernière publication il y a 7.5 h, minimum 12 h",
-    "title": "Veille analytique : deepcrossattention, webassembly, landlord's en 4 signaux à suivre"
+    "published": true,
+    "title": "Veille critique : ai-designed, astronomers, reprogram en 4 signaux à suivre",
+    "agent": "Critique-582.4",
+    "fitness": 0.828,
+    "path": "/home/runner/work/agent-evolution-system/agent-evolution-system/docs/posts/2026-11-28-veille-critique-ai-designed-astronomers-reprogram-en-4-signa.md"
   },
   "history": [
+    {
+      "generation": 582,
+      "population": 5,
+      "avg_fitness": 0.8088000000000001,
+      "best_fitness": 0.828
+    },
     {
       "generation": 581,
       "population": 5,
@@ -73,12 +81,6 @@
       "population": 5,
       "avg_fitness": 0.8263,
       "best_fitness": 0.8455
-    },
-    {
-      "generation": 572,
-      "population": 5,
-      "avg_fitness": 0.7980400000000001,
-      "best_fitness": 0.7982
     }
   ]
 }
