@@ -1,25 +1,33 @@
 {
-  "run_id": 613,
-  "generation_evaluated": 583,
-  "next_generation": 584,
+  "run_id": 614,
+  "generation_evaluated": 584,
+  "next_generation": 585,
   "items_ingested": 4,
   "llm_enabled": false,
   "llm_calls": 0,
   "population": {
     "population": 5,
-    "generation": 583,
-    "best_fitness": 0.845,
+    "generation": 584,
+    "best_fitness": 0.835,
     "best_agent": "Critique-582.4",
-    "best_agent_id": "858007fe3e5e4fba",
-    "avg_fitness": 0.845,
+    "best_agent_id": "3490bc0edb84431b",
+    "avg_fitness": 0.8254,
     "diversity": 1.0
   },
   "publication": {
-    "published": false,
-    "reason": "cadençage : dernière publication il y a 7.3 h, minimum 12 h",
-    "title": "Veille critique : show, 2027, predictions en 4 signaux à suivre"
+    "published": true,
+    "title": "Veille critique : cryptography, attention, wordpress en 4 signaux à suivre",
+    "agent": "Critique-582.4",
+    "fitness": 0.835,
+    "path": "/home/runner/work/agent-evolution-system/agent-evolution-system/docs/posts/2026-11-29-veille-critique-cryptography-attention-wordpress-en-4-signau.md"
   },
   "history": [
+    {
+      "generation": 584,
+      "population": 5,
+      "avg_fitness": 0.8253999999999999,
+      "best_fitness": 0.835
+    },
     {
       "generation": 583,
       "population": 5,
@@ -73,12 +81,6 @@
       "population": 5,
       "avg_fitness": 0.83362,
       "best_fitness": 0.8385
-    },
-    {
-      "generation": 574,
-      "population": 5,
-      "avg_fitness": 0.81386,
-      "best_fitness": 0.8139
     }
   ]
 }
