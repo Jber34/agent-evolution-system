@@ -1,25 +1,33 @@
 {
-  "run_id": 615,
-  "generation_evaluated": 585,
-  "next_generation": 586,
+  "run_id": 616,
+  "generation_evaluated": 586,
+  "next_generation": 587,
   "items_ingested": 4,
   "llm_enabled": false,
   "llm_calls": 0,
   "population": {
     "population": 5,
-    "generation": 585,
-    "best_fitness": 0.84,
+    "generation": 586,
+    "best_fitness": 0.828,
     "best_agent": "Concis-585.5",
-    "best_agent_id": "ffdba6e387924daf",
-    "avg_fitness": 0.8208,
+    "best_agent_id": "290b943171c64054",
+    "avg_fitness": 0.828,
     "diversity": 1.0
   },
   "publication": {
-    "published": false,
-    "reason": "cadençage : dernière publication il y a 9.8 h, minimum 12 h",
-    "title": "Veille concis : crowdsourcing, mainstream, verifiable en 4 signaux à suivre"
+    "published": true,
+    "title": "Veille concis : understanding, cryptography, interactive en 4 signaux à suivre",
+    "agent": "Concis-585.5",
+    "fitness": 0.828,
+    "path": "/home/runner/work/agent-evolution-system/agent-evolution-system/docs/posts/2026-11-29-veille-concis-understanding-cryptography-interactive-en-4-si.md"
   },
   "history": [
+    {
+      "generation": 586,
+      "population": 5,
+      "avg_fitness": 0.828,
+      "best_fitness": 0.828
+    },
     {
       "generation": 585,
       "population": 5,
@@ -73,12 +81,6 @@
       "population": 5,
       "avg_fitness": 0.81354,
       "best_fitness": 0.8137
-    },
-    {
-      "generation": 576,
-      "population": 5,
-      "avg_fitness": 0.81402,
-      "best_fitness": 0.8141
     }
   ]
 }
