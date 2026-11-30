@@ -1,25 +1,33 @@
 {
-  "run_id": 617,
-  "generation_evaluated": 587,
-  "next_generation": 588,
-  "items_ingested": 4,
+  "run_id": 618,
+  "generation_evaluated": 588,
+  "next_generation": 589,
+  "items_ingested": 8,
   "llm_enabled": false,
   "llm_calls": 0,
   "population": {
     "population": 5,
-    "generation": 587,
-    "best_fitness": 0.852,
-    "best_agent": "Concis-585.5",
-    "best_agent_id": "0ed5fdffe5ae474b",
-    "avg_fitness": 0.8424,
+    "generation": 588,
+    "best_fitness": 0.8569,
+    "best_agent": "Analytique-588.5",
+    "best_agent_id": "3b9becdcba694793",
+    "avg_fitness": 0.8567,
     "diversity": 1.0
   },
   "publication": {
-    "published": false,
-    "reason": "cadençage : dernière publication il y a 7.3 h, minimum 12 h",
-    "title": "Veille concis : commencement, multi-token, predictors en 4 signaux à suivre"
+    "published": true,
+    "title": "Veille analytique : données, cyberattaque, artex en 8 signaux à suivre",
+    "agent": "Analytique-588.5",
+    "fitness": 0.8569,
+    "path": "/home/runner/work/agent-evolution-system/agent-evolution-system/docs/posts/2026-11-30-veille-analytique-donnees-cyberattaque-artex-en-8-signaux-a.md"
   },
   "history": [
+    {
+      "generation": 588,
+      "population": 5,
+      "avg_fitness": 0.8566800000000001,
+      "best_fitness": 0.8569
+    },
     {
       "generation": 587,
       "population": 5,
@@ -73,12 +81,6 @@
       "population": 5,
       "avg_fitness": 0.8177999999999999,
       "best_fitness": 0.818
-    },
-    {
-      "generation": 578,
-      "population": 5,
-      "avg_fitness": 0.8074,
-      "best_fitness": 0.8074
     }
   ]
 }

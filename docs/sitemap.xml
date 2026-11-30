@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://iimfaii.github.io/agent-evolution-system/</loc><changefreq>daily</changefreq><priority>1.0</priority></url>
   <url><loc>https://iimfaii.github.io/agent-evolution-system/dashboard.html</loc><changefreq>hourly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://iimfaii.github.io/agent-evolution-system/posts/2026-11-30-veille-analytique-donnees-cyberattaque-artex-en-8-signaux-a.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://iimfaii.github.io/agent-evolution-system/posts/2026-11-29-veille-critique-cryptography-attention-wordpress-en-4-signau.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://iimfaii.github.io/agent-evolution-system/posts/2026-11-29-veille-concis-understanding-cryptography-interactive-en-4-si.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://iimfaii.github.io/agent-evolution-system/posts/2026-11-28-veille-critique-ai-designed-astronomers-reprogram-en-4-signa.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
